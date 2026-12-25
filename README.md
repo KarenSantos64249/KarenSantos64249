@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm KarenSantos64249 🎲
 
-<!--
-**KarenSantos64249/KarenSantos64249** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Getting better at Rust
 
-Here are some ideas to get you started:
+> Hey all — AI engineer · C & Linux · Korean & Swedish · rock climbing & game dev
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Rust, PHP, Lua, C++, Java & Kotlin, JavaScript & React, OCaml
+- Loves skiing and piano
+- Weekends are for side projects and long walks
+- 📍 Around Waterloo, ON
+- 🧪 Exploring CSS
+- 🌱 Learning Turkish and French
+- 📍 Based in Waterloo, ON
+
+_That's all for now — have a great day._
